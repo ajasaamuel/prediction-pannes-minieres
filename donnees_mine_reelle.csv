@@ -1,0 +1,6 @@
+Machine,Temperature,Vibration,Heures_de_travail,Va_tomber_en_panne
+Excavatrice_01,85,2.1,1200,0
+Concasseur_02,102,4.8,3400,1
+Foreuse_03,78,1.5,800,0
+Broyeur_04,110,5.9,4500,1
+Camion_05,92,3.2,2100,0
