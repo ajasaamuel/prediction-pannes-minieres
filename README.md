@@ -2,7 +2,7 @@
 # 🚨 IA - Prédiction de Pannes Minières
 
 ## C'est quoi ce projet ?
-Une Intelligence Artificielle qui prédit si une machine de mine va tomber en panne AVANT qu'elle casse. Pour éviter d'arrêter toute la mine et perdre des millions.
+Une Intelligence Artificielle qui prédit si une machine de mine va tomber en panne AVANT qu'elle ne casse, afin d'éviter l'arrêt des activités sur toute la mine et la perte de grosses sommes d'argent.
 
 ## Résultat de mon IA
 - **Précision : 97,5%**
