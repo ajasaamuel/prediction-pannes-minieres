@@ -1,3 +1,4 @@
+🚀 Essayez mon IA en ligne ici : https://prediction-pannes-minieres-xnqckuxt4pve5g3bp7tqos.streamlit.app/
 
 # 🚨 IA - Prédiction de Pannes Minières
 
